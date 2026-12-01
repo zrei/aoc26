@@ -1,0 +1,45 @@
+package main
+
+import (
+	day1 "aoc26/Day1"
+	definition "aoc26/aocCommon/go/definitions"
+	"fmt"
+	"os"
+	"strconv"
+)
+
+func main() {
+	var dayProcess definition.Day
+
+	if len(os.Args) <= 1 {
+		fmt.Println("Did not provide day!")
+		return
+	}
+
+	dayNumStr := os.Args[1]
+	dayNum, err := strconv.ParseInt(dayNumStr, 10, 32)
+	if err != nil {
+		fmt.Printf("Invalid day num argument %s\n", dayNumStr)
+	}
+
+	dayFilePath := fmt.Sprintf("Day%d/Day%d.in", dayNum, dayNum)
+	if len(os.Args) > 2 {
+		dayFilePath = os.Args[2]
+	}
+
+	switch dayNum {
+	case 1:
+		dayProcess = day1.NewDay1(dayFilePath)
+	default:
+		fmt.Printf("Day num %d not implemented\n", dayNum)
+		return
+	}
+
+	if dayProcess == nil {
+		fmt.Println("Failure to init day process")
+		return
+	}
+
+	dayProcess.RunPart1()
+	dayProcess.RunPart2()
+}
