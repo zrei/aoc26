@@ -30,7 +30,7 @@ func (d *Day1) RunPart1() {
 	partSum := make(map[interface{}]int64)
 
 	for true {
-		line, ok := d.reader.ReadLine()
+		line, ok := d.reader.ReadNextLine()
 		if !ok {
 			break
 		}
@@ -58,7 +58,7 @@ func (d *Day1) RunPart2() {
 	partSum := make(map[interface{}]int64)
 
 	for true {
-		line, ok := d.reader.ReadLine()
+		line, ok := d.reader.ReadNextLine()
 		if !ok {
 			break
 		}

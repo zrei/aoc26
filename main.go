@@ -2,6 +2,7 @@ package main
 
 import (
 	day1 "aoc26/Day1"
+	day2 "aoc26/Day2"
 	definition "aoc26/aocCommon/go/definitions"
 	"fmt"
 	"os"
@@ -24,12 +25,14 @@ func main() {
 
 	dayFilePath := fmt.Sprintf("Day%d/Day%d.in", dayNum, dayNum)
 	if len(os.Args) > 2 {
-		dayFilePath = os.Args[2]
+		dayFilePath = fmt.Sprintf("Day%d/%s.in", dayNum, os.Args[2])
 	}
 
 	switch dayNum {
 	case 1:
 		dayProcess = day1.NewDay1(dayFilePath)
+	case 2:
+		dayProcess = day2.NewDay2(dayFilePath)
 	default:
 		fmt.Printf("Day num %d not implemented\n", dayNum)
 		return
