@@ -1,7 +1,7 @@
 package day2
 
 import (
-	reader "aoc26/aocCommon/go/readers"
+	reader "aocMain/aocCommon/go/readers"
 	"fmt"
 )
 

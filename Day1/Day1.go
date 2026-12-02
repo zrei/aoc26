@@ -1,8 +1,8 @@
 package day1
 
 import (
-	containers "aoc26/aocCommon/go/containers"
-	reader "aoc26/aocCommon/go/readers"
+	containers "aocMain/aocCommon/go/containers"
+	reader "aocMain/aocCommon/go/readers"
 	"container/heap"
 	"fmt"
 	"strconv"

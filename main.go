@@ -1,9 +1,9 @@
 package main
 
 import (
-	day1 "aoc26/Day1"
-	day2 "aoc26/Day2"
-	definition "aoc26/aocCommon/go/definitions"
+	day1 "aocMain/Day1"
+	day2 "aocMain/Day2"
+	definition "aocMain/aocCommon/go/definitions"
 	"fmt"
 	"os"
 	"strconv"
