@@ -4,6 +4,7 @@ import (
 	day1 "aocMain/Day1"
 	day2 "aocMain/Day2"
 	day3 "aocMain/Day3"
+	day4 "aocMain/Day4"
 	definition "aocMain/aocCommon/go/definitions"
 	"fmt"
 	"os"
@@ -36,6 +37,8 @@ func main() {
 		dayProcess = day2.NewDay2(dayFilePath)
 	case 3:
 		dayProcess = day3.NewDay3(dayFilePath)
+	case 4:
+		dayProcess = day4.NewDay4(dayFilePath)
 	default:
 		fmt.Printf("Day num %d not implemented\n", dayNum)
 		return
